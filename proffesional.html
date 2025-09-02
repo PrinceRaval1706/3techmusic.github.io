@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Mode - 3(tech) Studios Music</title>
+  <link rel="stylesheet" href="proffesional.css">
+  <style>
+    /* Ensure songs section is left-aligned and at the bottom */
+    .songs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin: 40px 0 0 0;
+      justify-items: start;
+      align-items: start;
+    }
+    .song {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: #232323;
+      border-radius: 12px;
+      padding: 18px 18px 12px 18px;
+      box-shadow: 0 2px 8px #0002;
+      width: 100%;
+      max-width: 340px;
+    }
+    .song h3 {
+      margin-bottom: 6px;
+      font-size: 1.08em;
+      color: #fff;
+    }
+    .song span {
+      font-size: 0.95em;
+      color: #aaa;
+      margin-bottom: 8px;
+    }
+    .song audio {
+      width: 100%;
+      margin-bottom: 8px;
+    }
+    .song button {
+      margin-top: 4px;
+      padding: 6px 18px;
+      border-radius: 6px;
+      border: none;
+      background: #ff3b3b;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .song button:hover {
+      background: #ffb347;
+      color: #222;
+    }
+    /* Remove center alignment from section */
+    section.songs {
+      text-align: left;
+    }
+    /* Responsive: keep songs at bottom */
+    main {
+      display: flex;
+      flex-direction: column;
+      min-height: 80vh;
+      justify-content: flex-start;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">🎵 3 (tech) music</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="proffesional.html" class="active">Professional</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <form id="searchForm" style="display:inline-block; margin-left:20px;">
+      <input type="text" id="searchInput" placeholder="Search songs..." />
+      <button type="submit">Search</button>
+    </form>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <header class="hero">
+      <h1 style="margin-top:60px;">Professional Songs Mode</h1>
+      <p style="margin-bottom: 32px;">Handpicked playlist for professionals — relax, focus, and enjoy!</p>
+    </header>
+
+    <h2 style="margin: 0 0 18px 12px; text-align:left;">Song List</h2>
+    <section class="songs">
+      <div class="song">
+        <h3>Blue Eyes - Yo Yo Honey Singh</h3>
+        <span>3:40</span>
+        <audio id="audio0">
+          <source src="songs/Blue Eyes Yo Yo Honey Singh 128 Kbps.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(0)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Brown Rang - Yo Yo Honey Singh</h3>
+        <span>3:50</span>
+        <audio id="audio1">
+          <source src="songs/Brown Rang International Villager 128 Kbps.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(1)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Jatt Mehkma - Yo Yo Honey Singh</h3>
+        <span>3:30</span>
+        <audio id="audio2">
+          <source src="songs/Jatt Mehkma Glory 128 Kbps (1).mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(2)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Love Dose - Yo Yo Honey Singh</h3>
+        <span>3:33</span>
+        <audio id="audio3">
+          <source src="songs/Love Dose Desi Kalakaar 128 Kbps.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(3)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Lungi Dance - Yo Yo Honey Singh</h3>
+        <span>4:32</span>
+        <audio id="audio4">
+          <source src="songs/Lungi_Dance_6.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(4)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Millionaire - Yo Yo Honey Singh</h3>
+        <span>3:45</span>
+        <audio id="audio5">
+          <source src="songs/Millionaire Glory 128 Kbps.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(5)">Play</button>
+      </div>
+      <div class="song">
+        <h3>One Thousand Miles - Vanessa Carlton</h3>
+        <span>4:00</span>
+        <audio id="audio6">
+          <source src="songs/One Thousand Miles(DJJOhAL.Com).mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(6)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Paisa Hai To Badi Badi Bate - Farzi (Hindi)</h3>
+        <span>2:55</span>
+        <audio id="audio7">
+          <source src="songs/Paisa Hai To Badi Badi Bate - Farzi ! Hindi.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(7)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Scam 1992 Theme Song</h3>
+        <span>2:30</span>
+        <audio id="audio8">
+          <source src="songs/scam_1992_theme_song.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(8)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Die With A Smile</h3>
+        <span>3:10</span>
+        <audio id="audio9">
+          <source src="songs/Die With A Smile (PenduJatt.Com.Se).mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(9)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Fell For You - Shubh</h3>
+        <span>2:45</span>
+        <audio id="audio10">
+          <source src="songs/Fell For You - Shubh.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(10)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Jhol Acoustic - Maanu</h3>
+        <span>3:20</span>
+        <audio id="audio11">
+          <source src="songs/Jhol Acoustic Maanu 128 Kbps.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(11)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Mafia Mentality</h3>
+        <span>3:15</span>
+        <audio id="audio12">
+          <source src="songs/Mafia Mentality (PenduJatt.Com.Se).mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(12)">Play</button>
+      </div>
+      <div class="song">
+        <h3>O Mahi O Mahi</h3>
+        <span>3:25</span>
+        <audio id="audio13">
+          <source src="songs/o_mahi_o_mahi.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(13)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Perfect</h3>
+        <span>4:10</span>
+        <audio id="audio14">
+          <source src="songs/perfect.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(14)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Sultan</h3>
+        <span>3:55</span>
+        <audio id="audio15">
+          <source src="songs/sultan.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(15)">Play</button>
+      </div>
+      <div class="song">
+        <h3>Tum Prem Ho</h3>
+        <span>4:20</span>
+        <audio id="audio16">
+          <source src="songs/tum_prem_ho.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playSong(16)">Play</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('searchForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      const songs = document.querySelectorAll('.songs .song');
+      songs.forEach(song => {
+        const title = song.querySelector('h3').textContent.toLowerCase();
+        song.style.display = title.includes(query) ? '' : 'none';
+      });
+    });
+
+    let currentAudio = null;
+    function playSong(index) {
+      if (currentAudio && !currentAudio.paused) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      }
+      const audio = document.getElementById('audio' + index);
+      if (audio) {
+        audio.currentTime = 0;
+        audio.play();
+        currentAudio = audio;
+      }
+    }
+    window.addEventListener('beforeunload', function() {
+      if (currentAudio && !currentAudio.paused) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      }
+    });
+  </script>
+
+  <footer>
+    <p>&copy; 2025 MyMusic. All rights reserved.</p>
+  </footer>
+</body>
+</html>
